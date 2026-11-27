@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Корморан Страйк и Роберт Гэлбрейт — человек под псевдонимом</title>
+<meta name="description" content="Познавательный сайт о цикле романов Джоан Роулинг о частном детективе Корморане Страйке, написанных под псевдонимом Роберт Гэлбрейт: факты, книги, кадры из сериала BBC и гравюрные иллюстрации.">
+<style>
+:root{
+  --paper:#e9dcc0;
+  --paper-2:#e2d2b2;
+  --paper-dark:#d6c3a0;
+  --ink:#33251a;
+  --ink-soft:#5b4634;
+  --red:#8c1f1c;
+  --red-dark:#651413;
+  --gold:#a9834a;
+  --gold-light:#c9a86b;
+  --frame:#4a3527;
+  --maxw:1180px;
+  --serif:"Georgia","Iowan Old Style","Times New Roman","PT Serif",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  color:var(--ink);
+  font-family:var(--serif);
+  font-size:18px;
+  line-height:1.65;
+  background-color:var(--paper);
+  background-image:
+    radial-gradient(ellipse at 20% 0%, rgba(255,252,240,.75), transparent 60%),
+    radial-gradient(ellipse at 90% 100%, rgba(120,85,50,.18), transparent 55%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='240' height='240' filter='url(%23n)' opacity='0.22'/></svg>");
+  background-attachment:fixed;
+}
+::selection{background:var(--red);color:#f6ecd8}
+
+/* ---------- texture / progress ---------- */
+.grain{position:fixed;inset:0;pointer-events:none;z-index:9;opacity:.2;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='f'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/><feColorMatrix type='saturate' values='0'/></filter><rect width='300' height='300' filter='url(%23f)' opacity='0.5'/></svg>");}
+.vignette{position:fixed;inset:0;pointer-events:none;z-index:8;
+  box-shadow:inset 0 0 220px rgba(70,45,20,.32), inset 0 0 60px rgba(70,45,20,.12);}
+#progress{position:fixed;top:0;left:0;height:4px;width:0;z-index:50;background:linear-gradient(90deg,var(--red-dark),var(--red),var(--gold));box-shadow:0 0 8px rgba(140,31,28,.6)}
+
+/* ---------- nav ---------- */
+nav.top{
+  position:sticky;top:0;z-index:40;
+  background:linear-gradient(180deg,rgba(233,220,192,.97),rgba(224,209,178,.94));
+  border-bottom:3px double var(--frame);
+  backdrop-filter:blur(3px);
+  box-shadow:0 6px 18px rgba(70,45,20,.18);
+}
+nav.top .inner{max-width:var(--maxw);margin:0 auto;display:flex;align-items:center;gap:18px;padding:8px 18px;flex-wrap:wrap;justify-content:center}
+nav.top .brand{font-size:.82rem;letter-spacing:.28em;text-transform:uppercase;color:var(--red-dark);font-weight:bold;white-space:nowrap}
+nav.top a{color:var(--ink-soft);text-decoration:none;font-size:.86rem;letter-spacing:.1em;text-transform:uppercase;padding:5px 2px;border-bottom:1px solid transparent;transition:.25s}
+nav.top a:hover{color:var(--red);border-bottom-color:var(--red)}
+
+/* ---------- layout ---------- */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+section{padding:64px 0 12px;position:relative}
+.eyebrow{font-size:.8rem;letter-spacing:.42em;text-transform:uppercase;color:var(--red);text-align:center;margin:0 0 6px}
+h2{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.15;text-align:center;margin:.1em 0 .25em;letter-spacing:.02em}
+h2 .sm{display:block;font-size:.42em;letter-spacing:.32em;text-transform:uppercase;color:var(--ink-soft);margin-top:12px;font-weight:normal}
+h3{font-size:1.18rem;letter-spacing:.04em;margin:0 0 .35em}
+p{margin:0 0 1em}
+.lead{font-size:1.09rem}
+.center{text-align:center}
+
+/* ornamental divider */
+.ornament{display:flex;align-items:center;justify-content:center;gap:14px;margin:14px auto 30px;color:var(--gold);max-width:520px}
+.ornament::before,.ornament::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.ornament svg{width:34px;height:18px;flex:none}
+
+/* ---------- hero ---------- */
+header.hero{position:relative;padding:34px 0 0;overflow:hidden}
+.hero-card{
+  max-width:var(--maxw);margin:0 auto;position:relative;
+  border:2px solid var(--frame);
+  box-shadow:0 0 0 8px var(--paper),0 0 0 10px var(--gold-light),0 26px 60px rgba(60,38,18,.35);
+  background:var(--paper-2);
+}
+.hero-panorama{position:relative;display:block;line-height:0}
+.hero-panorama img{width:100%;display:block}
+.hero-panorama::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(233,220,192,.12),rgba(233,220,192,.22) 30%,rgba(233,220,192,.86) 62%,var(--paper-2))}
+.hero-titles{position:relative;margin-top:-13%;text-align:center;padding:0 22px 30px;z-index:2}
+.hero-kicker{display:inline-block;font-size:clamp(.62rem,1.5vw,.82rem);letter-spacing:.5em;text-transform:uppercase;color:var(--red-dark);margin-bottom:10px;background:rgba(233,220,192,.7);padding:3px 12px 3px 16px;box-shadow:0 0 18px 10px rgba(233,220,192,.7)}
+h1{
+  font-size:clamp(2.1rem,7.2vw,5rem);line-height:.95;margin:0;letter-spacing:.02em;
+  text-transform:uppercase;
+  color:#2f2116;
+  text-shadow:1px 1px 0 rgba(255,248,230,.7),0 2px 0 rgba(120,90,50,.25);
+}
+h1 .thin{display:block;font-size:.34em;letter-spacing:.34em;font-weight:normal;margin-top:14px;color:var(--red-dark)}
+.hero-sub{max-width:660px;margin:18px auto 0;font-size:1.02rem;color:#4a3626}
+.hero-badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.badge{
+  border:1px solid var(--frame);background:rgba(255,250,238,.55);
+  padding:6px 14px;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--red-dark);
+  box-shadow:inset 0 0 0 3px rgba(169,131,74,.18);
+}
+.hero-footnote{padding:10px 18px 16px;text-align:center;font-size:.8rem;color:#6d5842;letter-spacing:.04em}
+
+/* ---------- fact cards (infographic) ---------- */
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+section[id]{scroll-margin-top:70px}
+
+.fact{
+  position:relative;background:rgba(255,250,238,.5);
+  border:1px solid rgba(74,53,39,.55);
+  box-shadow:0 10px 26px rgba(70,45,20,.12),inset 0 0 0 4px rgba(255,250,238,.35);
+  padding:26px 24px 22px;
+}
+.fact::before{content:"";position:absolute;inset:6px;border:1px solid rgba(169,131,74,.45);pointer-events:none}
+.num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#a53129,#651413);
+  color:#f7ead2;font-size:1.45rem;line-height:1;
+  box-shadow:0 3px 0 rgba(60,20,15,.35),inset 0 0 0 2px rgba(247,234,210,.25);
+  margin-bottom:12px;
+}
+.fact h3{margin-top:0;color:#3a2818}
+.fact p{margin:0;font-size:.97rem;color:#4c3a29}
+.fact .tagline{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--red);display:block;margin-bottom:8px}
+
+/* ---------- quote ---------- */
+.quote-block{
+  border-top:3px double var(--frame);border-bottom:3px double var(--frame);
+  padding:34px 22px;text-align:center;margin:40px 0 10px;
+  background:rgba(255,250,238,.35);
+}
+.quote-block blockquote{margin:0;font-size:clamp(1.1rem,2.4vw,1.5rem);font-style:italic;line-height:1.5;color:#3d2b1c}
+.quote-block cite{display:block;margin-top:14px;font-style:normal;font-size:.78rem;letter-spacing:.26em;text-transform:uppercase;color:var(--red)}
+.quote-mark{font-size:3.4rem;line-height:.4;color:var(--gold);display:block;margin-bottom:8px}
+
+/* ---------- portraits / dossiers ---------- */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--frame);background:rgba(255,250,238,.4);box-shadow:0 18px 46px rgba(70,45,20,.16)}
+.duo > article{padding:28px 26px}
+.duo > article + article{border-left:2px solid var(--frame)}
+.figure{margin:0 0 16px;position:relative}
+.figure img{width:100%;display:block;border:1px solid var(--frame);filter:contrast(1.02) saturate(1.02)}
+.figure figcaption{font-size:.74rem;letter-spacing:.1em;color:#6d5842;margin-top:6px;text-transform:uppercase}
+.dossier{border:1px solid rgba(74,53,39,.5);background:rgba(246,236,214,.65);padding:16px 18px;margin:18px 0 0;position:relative}
+.dossier h4{margin:0 0 10px;font-size:.76rem;letter-spacing:.3em;text-transform:uppercase;color:var(--red-dark)}
+.dossier dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0;font-size:.92rem}
+.dossier dt{color:#7a6247;letter-spacing:.04em;white-space:nowrap}
+.dossier dd{margin:0;color:#3d2b1c}
+.stamp{
+  position:absolute;right:10px;top:-14px;transform:rotate(-9deg);
+  border:3px double var(--red);color:var(--red);padding:3px 10px;font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;
+  opacity:.75;background:rgba(255,250,238,.4);
+}
+
+/* ---------- timeline ---------- */
+.timeline{position:relative;margin:10px auto 0;max-width:880px;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,transparent,var(--gold),var(--gold),transparent)}
+.tl-item{position:relative;margin-bottom:26px;padding-left:8px}
+.tl-item::before{content:"";position:absolute;left:-31px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:3px solid var(--red)}
+.tl-year{font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:var(--red);display:block;margin-bottom:2px}
+.tl-item p{margin:0;font-size:.98rem}
+
+/* ---------- books ---------- */
+.books{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;align-items:start}
+.book{
+  display:grid;grid-template-columns:178px minmax(0,1fr);gap:0;
+  border:1px solid var(--frame);background:rgba(255,250,238,.55);
+  box-shadow:0 8px 24px rgba(70,45,20,.12);
+  transition:transform .35s ease,box-shadow .35s ease;
+  position:relative;
+}
+.book:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(70,45,20,.24)}
+.book .ill{position:relative;overflow:hidden;border-right:1px solid rgba(74,53,39,.4)}
+.book .ill img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.02);transition:transform .6s ease}
+.book .body{padding:16px 18px 18px}
+.book .bnum{position:absolute;left:8px;top:8px;z-index:2;width:34px;height:34px;font-size:1.05rem;margin:0}
+.book .year{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--red);display:block}
+.book h3{font-size:1.06rem;margin:.15em 0 .3em}
+.book p{font-size:.9rem;margin:0 0 .6em;color:#4c3a29}
+.book .meta{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#7a6247;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.book .bookhead .chev.meta-chev{margin-left:0}
+.book .screen{border:1px solid var(--red);color:var(--red);padding:1px 7px;font-size:.64rem;letter-spacing:.16em}
+.book.upcoming{grid-template-columns:250px minmax(0,1fr);border:2px dashed rgba(74,53,39,.6);background:linear-gradient(180deg,rgba(255,252,242,.92),rgba(246,236,214,.92));box-shadow:0 14px 34px rgba(70,45,20,.16)}
+.book.upcoming .body{max-width:760px;padding:22px 26px 24px}
+.book.upcoming .year{color:var(--red-dark);font-size:.74rem;font-weight:bold}
+.book.upcoming h3{font-size:1.45rem;line-height:1.15;margin:.1em 0 .45em}
+.book.upcoming p{font-size:.96rem;line-height:1.6;color:#43311f;max-width:64ch}
+.book.upcoming p.note{font-size:.9rem;color:#5b4634;border-left:3px solid var(--gold);padding-left:12px;margin-top:.9em}
+.book.upcoming .meta{margin-top:16px;gap:8px}
+.book.upcoming .meta span{border:1px solid rgba(74,53,39,.35);background:rgba(233,220,192,.7);padding:4px 10px;letter-spacing:.1em}
+@media (max-width:640px){.book.upcoming{grid-template-columns:1fr}.book.upcoming .body{padding:16px 16px 18px;max-width:none}.book.upcoming .ill img{max-height:320px}}
+
+/* ---------- gallery ---------- */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
+.shot{margin:0;background:rgba(255,250,238,.5);border:1px solid var(--frame);padding:8px;box-shadow:0 8px 22px rgba(70,45,20,.14)}
+.shot img{width:100%;display:block;filter:saturate(.92) contrast(1.04);transition:filter .5s ease,transform .5s ease}
+.shot:hover img{filter:saturate(1.08) contrast(1.02)}
+.shot figcaption{font-size:.76rem;color:#5b4634;padding:8px 4px 2px;line-height:1.4}
+.shot figcaption b{color:var(--red-dark);letter-spacing:.06em}
+
+/* ---------- facts list ---------- */
+.factdeck{column-count:2;column-gap:18px}
+.fcard{break-inside:avoid;-webkit-column-break-inside:avoid;page-break-inside:avoid;margin:0 0 18px;display:block;background:rgba(255,250,238,.55);border:1px solid rgba(74,53,39,.55);box-shadow:0 8px 20px rgba(70,45,20,.1);transition:box-shadow .35s ease,background .35s ease,border-color .35s ease}
+.fcard:hover{box-shadow:0 14px 30px rgba(70,45,20,.16)}
+.fcard.open{background:rgba(255,250,238,.85);border-color:var(--frame);box-shadow:0 22px 46px rgba(70,45,20,.22)}
+.fhead{width:100%;display:grid;grid-template-columns:50px 1fr 30px;gap:14px;align-items:start;background:none;border:0;padding:18px 18px 16px;text-align:left;font-family:var(--serif);cursor:pointer;color:inherit}
+.fcard .n{font-size:1.9rem;line-height:1;color:var(--red);font-weight:bold;text-align:right;font-family:Georgia,serif;transition:transform .3s ease}
+.fcard.open .n,.open .n{transform:scale(1.06)}
+.ftag{display:block;font-size:.64rem;letter-spacing:.24em;text-transform:uppercase;color:#8a7358;margin-bottom:4px}
+.ftitle{display:block;font-size:1.06rem;font-weight:bold;color:#2f2116;line-height:1.3;transition:color .25s ease}
+.fhead:hover .ftitle{color:var(--red-dark)}
+.fteaser{display:block;font-size:.9rem;color:#5b4634;margin-top:5px;line-height:1.45}
+.chev{width:26px;height:26px;border:1px solid rgba(74,53,39,.45);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:transform .4s ease,background .3s ease;margin-top:3px;flex:none}
+.chev svg{width:15px;height:15px;fill:none;stroke:var(--red);stroke-width:2;stroke-linecap:round}
+.open .chev{transform:rotate(180deg);background:rgba(140,31,28,.1)}
+.fpanel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.4,0,.2,1)}
+.open .fpanel{grid-template-rows:1fr}
+.fpanel-in{overflow:hidden}
+.fbody{margin:0 18px;padding:14px 0 18px;border-top:1px dashed rgba(74,53,39,.35)}
+.fmedia{margin:0 0 14px}
+.fmedia img{width:100%;display:block;border:1px solid var(--frame);max-height:300px;object-fit:cover}
+.fmedia.tall img{object-position:50% 22%}
+.fcap{display:block;font-size:.72rem;color:#7a6247;padding-top:6px;font-style:italic;line-height:1.45}
+.fdetail p{font-size:.93rem;margin:0 0 .75em}
+.fdetail ul{margin:0 0 .8em;padding:0;list-style:none}
+.fdetail li{font-size:.91rem;padding-left:17px;position:relative;margin-bottom:6px;color:#4c3a29}
+.fdetail li::before{content:"◆";position:absolute;left:0;top:0;color:var(--gold);font-size:.62rem;line-height:1.7}
+.fstats{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0}
+.fstats span{border:1px solid rgba(74,53,39,.4);background:rgba(233,220,192,.65);padding:3px 9px;font-size:.74rem;letter-spacing:.05em;color:var(--red-dark)}
+.fquote{margin:10px 0 0;padding-left:12px;border-left:3px solid var(--gold);font-style:italic;font-size:.92rem;color:#4c3a29}
+.deck-tools{display:flex;justify-content:center;margin:0 0 26px}
+.deck-tools button{font-family:var(--serif);font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;background:rgba(255,250,238,.6);border:1px solid var(--frame);color:var(--red-dark);padding:9px 20px;transition:.25s;box-shadow:inset 0 0 0 3px rgba(169,131,74,.16)}
+.deck-tools button:hover{background:rgba(201,168,107,.35);transform:translateY(-1px)}
+
+/* ---------- glossary ---------- */
+.gloss{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
+.gloss b{display:block;color:var(--red-dark);letter-spacing:.04em;margin-bottom:2px}
+.fhead-plain{grid-template-columns:1fr 30px;padding:0}
+.fhead-plain .ftitle{font-size:1.02rem}
+.fcard.person .fhead{grid-template-columns:1fr 30px}
+.gloss{align-items:start}
+.fcard.person .fbody{margin:0 16px}
+/* карточки главы IV (сериал) */
+.fact-acc{position:relative}
+.fact .fhead{padding:0}
+.fact .fhead-plain{grid-template-columns:1fr 30px}
+.fact .fhead h3{margin:0}
+.fact .fpanel-in{padding-top:2px}
+/* книги: раскрывающаяся часть */
+.book{position:relative}
+.book .body{display:flex;flex-direction:column}
+.bookhead{display:block;width:100%;background:none;border:0;padding:0;text-align:left;font-family:var(--serif);color:inherit;cursor:pointer}
+.bookhead .meta{transition:color .25s ease}
+.bookhead:hover h3{color:var(--red-dark)}
+.book .chev.meta-chev{width:24px;height:24px;margin-left:auto;flex:none}
+.book .chev.meta-chev svg{width:14px;height:14px}
+.book .fpanel{margin-top:2px}
+.book .fbody{margin:0;padding:10px 0 0;border-top:1px dashed rgba(74,53,39,.35)}
+.book .fmedia img{max-height:220px}
+.book .fdetail p{font-size:.88rem}
+/* карточки-факты в главе I (уже .fact) — подсказка */
+.author-intro{display:grid;grid-template-columns:330px minmax(0,1fr);gap:30px;align-items:stretch;border:1px solid var(--frame);background:rgba(255,250,238,.55);padding:26px;box-shadow:0 16px 40px rgba(70,45,20,.16)}
+.author-portrait{margin:0}
+.author-portrait img{width:100%;display:block;border:1px solid rgba(74,53,39,.55);box-shadow:0 10px 24px rgba(70,45,20,.2)}
+.author-portrait figcaption{margin-top:10px;font-size:.76rem;letter-spacing:.06em;color:#5b4634;text-align:center;line-height:1.5}
+.author-portrait figcaption b{display:block;color:var(--red-dark);letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;margin-bottom:3px}
+.author-col{display:flex;flex-direction:column}
+.author-text p:last-of-type{margin-bottom:14px}
+.hintline{text-align:center;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:#8a7358;margin:-6px 0 22px}
+
+/* ---------- quiz ---------- */
+.quiz{max-width:820px;margin:0 auto}
+.q{border:1px solid var(--frame);background:rgba(255,250,238,.55);padding:20px 22px;margin-bottom:16px;box-shadow:0 8px 20px rgba(70,45,20,.1)}
+.q .qtext{font-weight:bold;margin-bottom:12px}
+.q .opts{display:grid;gap:8px}
+.q button{
+  font-family:var(--serif);font-size:.96rem;text-align:left;cursor:pointer;
+  background:rgba(233,220,192,.7);border:1px solid rgba(74,53,39,.5);color:#3d2b1c;
+  padding:9px 13px;transition:.2s;
+}
+.q button:hover:not(:disabled){background:rgba(201,168,107,.45);transform:translateX(3px)}
+.q button.correct{background:#5d6b45;border-color:#3f4a2f;color:#f4eeda}
+.q button.wrong{background:#8c1f1c;border-color:#651413;color:#f7ead2}
+.q .explain{display:none;margin-top:12px;font-size:.9rem;color:#4c3a29;border-left:3px solid var(--gold);padding-left:12px}
+.q .explain.show{display:block}
+.quiz-score{text-align:center;font-size:1.05rem;letter-spacing:.08em;margin-top:8px;color:var(--red-dark);min-height:1.6em}
+
+/* ---------- footer ---------- */
+footer{margin-top:64px;border-top:3px double var(--frame);background:rgba(214,195,160,.4);padding:38px 0 46px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr;gap:30px}
+footer h4{font-size:.76rem;letter-spacing:.3em;text-transform:uppercase;color:var(--red-dark);margin:0 0 10px}
+footer p,footer li{font-size:.86rem;color:#584434;line-height:1.6}
+footer ul{margin:0;padding-left:18px}
+.foot-brand{text-align:center;margin-top:34px;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:#7a6247}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:980px){
+  .grid-3,.gallery,.gloss{grid-template-columns:1fr 1fr}
+  .books{grid-template-columns:1fr}
+  .duo{grid-template-columns:1fr}
+  .duo > article + article{border-left:none;border-top:2px solid var(--frame)}
+  footer .cols{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  body{font-size:17px}
+  .grid-2,.grid-3,.gallery,.gloss{grid-template-columns:1fr}
+  .factdeck{column-count:1}
+  .author-intro{grid-template-columns:1fr;gap:18px;padding:18px}
+  .author-portrait{max-width:340px;margin:0 auto}
+  .fhead{grid-template-columns:38px 1fr 26px;gap:11px;padding:15px 14px 13px}
+  .fcard .n{font-size:1.55rem}
+  .fbody{margin:0 14px;padding:12px 0 16px}
+  .fmedia img{max-height:230px}
+  .book{grid-template-columns:1fr}
+  .book .ill{border-right:none;border-bottom:1px solid rgba(74,53,39,.4);max-height:210px}
+  .gloss div{border-right:none}
+  .hero-titles{margin-top:0;padding-top:14px}
+  .hero-panorama img{max-height:150px;object-fit:cover}
+  nav.top .inner{gap:10px;padding:6px 10px}
+  nav.top a{font-size:.74rem;letter-spacing:.06em}
+  nav.top .brand{font-size:.72rem;letter-spacing:.2em}
+  section{padding:46px 0 8px}
+}
+@media (prefers-reduced-motion:reduce){
+  .rv{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+  .book:hover{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="vignette" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div id="progress" aria-hidden="true"></div>
+
+<nav class="top">
+  <div class="inner">
+    <span class="brand">Страйк &amp; Гэлбрейт</span>
+    <a href="#pseudonym">Псевдоним</a>
+    <a href="#heroes">Герои</a>
+    <a href="#books">Книги</a>
+    <a href="#series">Сериал</a>
+    <a href="#facts">Факты</a>
+    <a href="#quiz">Викторина</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-card">
+      <div class="hero-panorama">
+        <img src="img/london.jpg" alt="Гравюра: Денмарк-стрит в Лондоне, витрина детективного агентства и музыкального магазина">
+      </div>
+      <div class="hero-titles">
+        <div class="hero-kicker">Познавательная история одного псевдонима</div>
+        <h1>Корморан Страйк<span class="thin">и писатель, скрывший лицо</span></h1>
+        <p class="hero-sub">Восемь романов, семь телесезонов и одна из самых изящных литературных мистификаций XXI века: автор «Гарри Поттера» на четыре месяца стала никому не известным мужчиной по имени Роберт Гэлбрейт.</p>
+        <div class="hero-badges">
+          <span class="badge">8 романов</span>
+          <span class="badge">7 сезонов BBC</span>
+          <span class="badge">20 000 000+ копий</span>
+          <span class="badge">43 языка</span>
+        </div>
+      </div>
+      <div class="hero-footnote">Денмарк-стрит, Сохо · офис «Страйк и Эллакотт» над баром 12 Bar Club · иллюстрация в стиле винтажной цветной литографии</div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ================= ПСЕВДОНИМ ================= -->
+  <section id="pseudonym">
+    <p class="eyebrow">Глава I</p>
+    <h2>Человек, которого не было<span class="sm">Как родился Роберт Гэлбрейт · карточки раскрываются</span></h2>
+    <div class="ornament"><svg viewBox="0 0 40 20" aria-hidden="true"><path d="M20 2c4 6 8 8 16 8-8 0-12 2-16 8-4-6-8-8-16-8 8 0 12-2 16-8z" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="20" cy="10" r="2" fill="currentColor"/></svg></div>
+
+    <div class="author-intro rv">
+      <aside class="author-col">
+        <figure class="author-portrait">
+          <img src="img/rowling_litho.jpg" alt="Джоан Роулинг, скрывавшаяся под псевдонимом Роберт Гэлбрейт — портрет по фотографии в стиле винтажной литографии">
+          <figcaption><b>Джоан Роулинг</b>она же «Роберт Гэлбрейт» · портрет по фотографии, переработанный в литографию серии</figcaption>
+        </figure>
+        <div class="dossier" style="margin-top:16px;padding-top:30px">
+          <span class="stamp">Совершенно секретно</span>
+          <h4>Маска автора</h4>
+          <dl>
+            <dt>Настоящее имя</dt><dd>Джоан Роулинг</dd>
+            <dt>Псевдоним</dt><dd>Robert Galbraith</dd>
+            <dt>Легенда</dt><dd>отставной офицер военной полиции</dd>
+            <dt>Лицо</dt><dd>не показывал 4 месяца</dd>
+            <dt>Разоблачён</dt><dd>13 июля 2013, The Sunday Times</dd>
+          </dl>
+        </div>
+      </aside>
+      <div class="author-text">
+        <p class="lead" style="margin-bottom:14px">4 апреля 2013 года в Лондоне вышел детективный роман «Зов кукушки» — уверенный дебют, который критики сравнили с работами П. Д. Джеймс и Рут Ренделл. На обложке стояло имя <b>Роберт Гэлбрейт</b>, а в биографии автора сообщалось: бывший военный, служил в Королевской военной полиции, поэтому не появляется на публике и не даёт фотографий.</p>
+        <p style="margin:0">За четыре месяца книга разошлась тиражом около <b>1 500 экземпляров</b> в твёрдой обложке (плюс примерно 7 000 цифровых и библиотечных копий). А 13 июля 2013 года газета <i>The Sunday Times</i> задала издателю неудобный вопрос — и оказалось, что «Роберт Гэлбрейт» и есть Джоан Роулинг. <b>14 июля</b> роман взлетел с 4 709-го места на первое в рейтинге Amazon.</p>
+        <p>К тому моменту за плечами у Роулинг было главное: «Гарри Поттер» тиражом более 450 миллионов копий и первый взрослый роман «Случайная вакансия» (2012). Именно поэтому ей так нужен был эксперимент без собственного имени — возможность услышать, что скажут о книге, а не об авторе.</p>
+        <p>Четыре месяца анонимности дали ей то, чего нельзя купить: обычные читательские отзывы, честные рецензии — и счастье снова быть «никем» на книжной полке. Портрет слева сделан по фотографии того времени и переработан в литографию, чтобы стоять в одном ряду с иллюстрациями серии.</p>
+        <p class="fquote">«Быть Робертом Гэлбрейтом было настолько освобождающим опытом… Мне хотелось, чтобы это длилось дольше».</p>
+        <div class="fstats" style="margin-top:14px">
+          <span>псевдоним: апрель 2013</span>
+          <span>разоблачение: 13 июля 2013</span>
+          <span>4 месяца в тени</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2" style="margin-top:26px">
+      <div class="fact rv acc" style="padding:0">
+        <button class="fhead" aria-expanded="false" style="padding:24px 24px 20px">
+          <span class="num" style="margin-bottom:12px">1</span>
+          <span><span class="tagline">Маскировка</span><span class="ftitle" style="font-size:1.18rem">Военная биография — «уважительная причина»</span><span class="fteaser">Легенда о бывшем офицере, который не даёт интервью и не публикует фотографий.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/x_uniform.jpg" alt="Иллюстрация: офицерская шинель и фуражка — униформа человека, которого никогда не было." loading="lazy"><span class="fcap">Иллюстрация: офицерская шинель и фуражка — униформа человека, которого никогда не было.</span></figure>
+          <div class="fdetail"><p>Легенда была продумана до мелочей: годы службы, работа в «гражданской сфере безопасности», отказ от фотографий и публичных выступлений. Издателю даже не пришлось врать — в выходных данных честно стояло, что Robert Galbraith — псевдоним.</p>
+          <p>Настоящая цель была другая: дать книге шанс быть прочитанной как книгу, а не как «новый роман автора „Гарри Поттера“». Для этого пришлось «сыграть мужчину» — и, по словам Роулинг, роль удалась.</p><div class="fstats"><span>0 интервью</span><span>0 фотографий</span><span>псевдоним указан честно</span></div></div>
+        </div></div></div>
+      </div>
+      <div class="fact rv acc" style="padding:0">
+        <button class="fhead" aria-expanded="false" style="padding:24px 24px 20px">
+          <span class="num" style="margin-bottom:12px">2</span>
+          <span><span class="tagline">Разоблачение</span><span class="ftitle" style="font-size:1.18rem">Слишком хороший дебют</span><span class="fteaser">Критики сравнили новичка с П. Д. Джеймс — и кто-то задал неудобный вопрос.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/x_press.jpg" alt="Иллюстрация: типографский станок — именно газета разрушила маскировку." loading="lazy"><span class="fcap">Иллюстрация: типографский станок — именно газета разрушила маскировку.</span></figure>
+          <div class="fdetail"><p>Роман хвалили за зрелость: «уверенный, атмосферный, умный». Слишком умный для дебютанта с армейским прошлым. Журналисты заметили совпадения — тот же агент и то же издательство, что у Роулинг, — а в Twitter пользователь под ником Judith Callegari прямо написал, кто скрывается за именем.</p>
+          <p>Всё решил прямой вопрос редактора <i>The Sunday Times</i>, отправленный издателю: «Я полагаю, что Роберт Гэлбрейт — это на самом деле Дж. К. Роулинг. Ответьте, пожалуйста, прямо». В субботу утром пришёл ответ: да.</p><div class="fstats"><span>13 июля 2013 — публикация</span><span>14 июля — № 1 на Amazon</span><span>репринт с новой биографией</span></div></div>
+        </div></div></div>
+      </div>
+      <div class="fact rv acc" style="padding:0">
+        <button class="fhead" aria-expanded="false" style="padding:24px 24px 20px">
+          <span class="num" style="margin-bottom:12px">3</span>
+          <span><span class="tagline">Мотив</span><span class="ftitle" style="font-size:1.18rem">Не хайп, а честная реакция</span><span class="fteaser">Ей нужны были отзывы читателей, которые не знают, кто автор.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/x_window.jpg" alt="Иллюстрация: ночной кабинет — работа без свидетелей и без ожиданий." loading="lazy"><span class="fcap">Иллюстрация: ночной кабинет — работа без свидетелей и без ожиданий.</span></figure>
+          <div class="fdetail"><p>Идея была в чистом эксперименте: получить отклик от людей, для которых имя на обложке ничего не значит. Роулинг сравнивала это с возвращением в начало карьеры — только теперь за плечами были опыт, дисциплина и полное отсутствие иллюзий.</p>
+          <p>Версию о рекламном трюке она отвергла сразу: «Если бы продажи были для меня главным, я бы с самого начала писала под своим именем и с максимальной помпой».</p><div class="fstats"><span>эксперимент, не реклама</span><span>«без хайпа и ожиданий»</span></div>
+            <p class="fquote">«Быть Робертом Гэлбрейтом было настолько освобождающим опытом… Мне хотелось, чтобы это длилось дольше».</p></div>
+        </div></div></div>
+      </div>
+      <div class="fact rv acc" style="padding:0">
+        <button class="fhead" aria-expanded="false" style="padding:24px 24px 20px">
+          <span class="num" style="margin-bottom:12px">4</span>
+          <span><span class="tagline">Продолжение</span><span class="ftitle" style="font-size:1.18rem">Псевдоним не сняли</span><span class="fteaser">Восемь романов, сказка и одна случайная тёзка — всё под одним именем.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/x_shelf.jpg" alt="Иллюстрация: книжная полка — все тома серии подписаны одним именем." loading="lazy"><span class="fcap">Иллюстрация: книжная полка — все тома серии подписаны одним именем.</span></figure>
+          <div class="fdetail"><p>После разоблачения обложки не меняли: на них по-прежнему стоит Robert Galbraith. Серия осталась «книгами Гэлбрейта», и это дало писательнице свободу, которой не было в «поттеровском» мире, — писать взрослый детектив, где герои курят, пьют и ошибаются.</p>
+          <p>В 2020 году имя снова попало в новости: фамилию псевдонима сравнили с именем психиатра Роберта Гэлбрейта Хита. Представители Роулинг заявили, что она о нём не знала, а совпадение случайно.</p><div class="fstats"><span>8 книг</span><span>+ «Икабог» (2020)</span><span>случайная тёзка — 2020</span></div></div>
+        </div></div></div>
+      </div>
+    </div>
+
+    <div class="quote-block rv">
+      <span class="quote-mark">“</span>
+      <blockquote>Я выбрала Роберта, потому что это одно из моих любимых мужских имён, потому что Роберт Ф. Кеннеди — мой герой, и потому что, к счастью, я не использовала его ни в «Поттере», ни в «Случайной вакансии».</blockquote>
+      <cite>Дж. К. Роулинг — о псевдониме, июль 2013</cite>
+    </div>
+
+    <div class="grid-3" style="margin-top:26px">
+      <div class="fact rv acc" style="padding:0">
+        <button class="fhead fhead-plain" aria-expanded="false" style="padding:22px 22px 18px">
+          <span><span class="tagline">Имя</span><span class="ftitle">«Роберт»</span><span class="fteaser">Одно из любимых мужских имён — и дань сенатору.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/t_robert.jpg" alt="Иллюстрация: значок предвыборной кампании на столе — имя в честь сенатора." loading="lazy"><span class="fcap">Иллюстрация: значок предвыборной кампании на столе — имя в честь сенатора.</span></figure>
+          <div class="fdetail"><p>Роулинг признавалась: «Роберт» — одно из её любимых мужских имён, и к тому же так звали Роберта Ф. Кеннеди, которого она называет своим героем. В «Поттере» и «Случайной вакансии» имя не встречалось — значит, было свободно.</p>
+          <p>Отдельная ирония в том, что самый известный в мире детектив-псевдоним появился из уважения к политику, а не из маркетинговых таблиц.</p></div>
+        </div></div></div>
+      </div>
+      <div class="fact rv acc" style="padding:0">
+        <button class="fhead fhead-plain" aria-expanded="false" style="padding:22px 22px 18px">
+          <span><span class="tagline">Фамилия</span><span class="ftitle">«Элла Гэлбрейт»</span><span class="fteaser">Фамилия из детской мечты, о происхождении которой автор не знает до сих пор.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/t_ella.jpg" alt="Иллюстрация: детская тетрадь и кукла — фамилия из детской мечты." loading="lazy"><span class="fcap">Иллюстрация: детская тетрадь и кукла — фамилия из детской мечты.</span></figure>
+          <div class="fdetail"><p>В детстве Джоан очень хотела, чтобы её звали Элла Гэлбрейт. Почему — она не может объяснить: никого с такой фамилией не встречала и не знает, откуда взяла это сочетание.</p>
+          <p>Именно поэтому фамилия казалась ей «своей»: не заимствованной у знаменитости, а придуманной в детстве — что для тайного псевдонима подходило идеально.</p></div>
+        </div></div></div>
+      </div>
+      <div class="fact rv acc" style="padding:0">
+        <button class="fhead fhead-plain" aria-expanded="false" style="padding:22px 22px 18px">
+          <span><span class="tagline">Отброшенный вариант</span><span class="ftitle">Л. А. Гэлбрейт</span><span class="fteaser">Вариант с инициалами, который слишком сильно намекал на автора.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/t_initials.jpg" alt="Иллюстрация: наборный ящик с литерами — вариант с инициалами, от которого отказались." loading="lazy"><span class="fcap">Иллюстрация: наборный ящик с литерами — вариант с инициалами, от которого отказались.</span></figure>
+          <div class="fdetail"><p>Писательница собиралась подписываться инициалами — «Л. А. Гэлбрейт». Но быстро сообразила: сочетание инициалов считывается как слишком прозрачная отсылка к «Дж. К. Роулинг», и отказалась.</p>
+          <p>В итоге осталось полное имя — и именно оно позволило четырёмстам страницам прожить четыре месяца в полной безвестности.</p></div>
+        </div></div></div>
+      </div>
+    </div>
+
+    <div class="timeline rv" style="margin-top:34px">
+      <div class="tl-item"><span class="tl-year">4 апреля 2013</span><p>Выходит «Зов кукушки» под именем Роберта Гэлбрейта. Скромные отзывы, скромные продажи.</p></div>
+      <div class="tl-item"><span class="tl-year">13 июля 2013</span><p><i>The Sunday Times</i> публикует разоблачение; издатель подтверждает: Гэлбрейт — псевдоним Джоан Роулинг.</p></div>
+      <div class="tl-item"><span class="tl-year">14 июля 2013</span><p>Книга — № 1 на Amazon; допечатка тиража с новой строкой в биографии автора.</p></div>
+      <div class="tl-item"><span class="tl-year">2014–2025</span><p>Выходят ещё семь романов — уже с читательской армией, но по-прежнему под именем Гэлбрейта.</p></div>
+      <div class="tl-item"><span class="tl-year">13 февраля 2026</span><p>Роулинг объявляет название девятой книги — <i>Sleep Tight, Evangeline</i> (рус. «Спи спокойно, Эванджелина»).</p></div>
+    </div>
+  </section>
+
+  <!-- ================= ГЕРОИ ================= -->
+  <section id="heroes">
+    <p class="eyebrow">Глава II</p>
+    <h2>Два детектива<span class="sm">Досье агентства «Страйк и Эллакотт»</span></h2>
+    <div class="ornament"><svg viewBox="0 0 40 20" aria-hidden="true"><path d="M20 2c4 6 8 8 16 8-8 0-12 2-16 8-4-6-8-8-16-8 8 0 12-2 16-8z" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="20" cy="10" r="2" fill="currentColor"/></svg></div>
+
+    <div class="duo rv">
+      <article>
+        <figure class="figure">
+          <img src="img/burke_litho.jpg" alt="Том Бёрк, исполнитель роли Корморана Страйка — портрет в стиле винтажной литографии">
+          <figcaption>Том Бёрк — исполнитель роли Страйка · портрет в литографии серии</figcaption>
+        </figure>
+        <span class="tagline" style="font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--red);display:block;margin-bottom:8px">Частный детектив</span>
+        <h3 style="font-size:1.5rem">Корморан Блю Страйк</h3>
+        <p>Сын рок-звезды и «супергруппи» — и одновременно человек, который вырос в сквотах и съёмных комнатах. Бывший следователь Специального отдела расследований (SIB) британской армии, потерявший в Афганистане часть правой ноги, но не потерявший профессию: он открыл собственную детективную контору, когда денег едва хватало на аренду.</p>
+        <div class="dossier">
+          <span class="stamp">Конфиденциально</span>
+          <h4>Личное дело</h4>
+          <dl>
+            <dt>Родился</dt><dd>23 ноября 1974, Труро, Корнуолл</dd>
+            <dt>Отец</dt><dd>Джонни Рокби, вокалист The Deadbeats</dd>
+            <dt>Мать</dt><dd>Леда Страйк, модель, умерла от передозировки</dd>
+            <dt>Служба</dt><dd>Британия, Афганистан; ампутация ниже колена</dd>
+            <dt>Офис</dt><dd>Денмарк-стрит, Сохо (рядом с гитарными магазинами)</dd>
+            <dt>Привычки</dt><dd>сигареты, эль, сон в мансарде над конторой</dd>
+            <dt>Партнёр</dt><dd>Робин Эллакотт</dd>
+          </dl>
+        </div>
+        <p style="margin-top:16px;margin-bottom:0;font-size:.95rem">Его главный инструмент — не пистолет, а способность видеть в беседе то, что собеседник пытается спрятать. И ещё упрямство: за долги, за аренду, за истину.</p>
+      </article>
+
+      <article>
+        <figure class="figure">
+          <img src="img/grainger_litho.jpg" alt="Холлидей Грейнджер, исполнительница роли Робин Эллакотт — портрет в стиле винтажной литографии">
+          <figcaption>Холлидей Грейнджер — исполнительница роли Робин · портрет в литографии серии</figcaption>
+        </figure>
+        <span class="tagline" style="font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--red);display:block;margin-bottom:8px">Партнёр агентства</span>
+        <h3 style="font-size:1.5rem">Робин Венетия Эллакотт</h3>
+        <p>Пришла в контору на Денмарк-стрит как <b>временный секретарь</b> — и осталась навсегда. Чуткость к людям, память на детали и талант к наблюдению превратили её из помощницы в равного соратника: к седьмой книге её имя уже стоит на двери агентства.</p>
+        <div class="dossier">
+          <span class="stamp">Сотрудник года</span>
+          <h4>Личное дело</h4>
+          <dl>
+            <dt>Родилась</dt><dd>9 октября 1984, Машам, Северный Йоркшир</dd>
+            <dt>Пришла</dt><dd>2010 год — временная работа</dd>
+            <dt>Стала</dt><dd>партнёром-стажёром после «Шелкопряда»</dd>
+            <dt>Дверь</dt><dd>имя на табличке — с «Чернильно-чёрного сердца»</dd>
+            <dt>Умеет</dt><dd>водить Land Rover Defender, работать под прикрытием</dd>
+            <dt>Личное</dt><dd>брак с бухгалтером Мэтью Канлиффом — и развод</dd>
+          </dl>
+        </div>
+        <p style="margin-top:16px;margin-bottom:0;font-size:.95rem">Именно ей достаются самые рискованные задания: устроиться в компанию, войти в закрытую общину, стать «своей» в чужом мире. Именно её глазами цикл смотрит на людей с сочувствием, а не только с подозрением.</p>
+      </article>
+    </div>
+
+    <h3 style="text-align:center;margin-top:44px;font-size:1.1rem;letter-spacing:.24em;text-transform:uppercase;color:var(--red-dark)">Кто ещё есть в этом мире<small style="display:block;font-size:.72rem;letter-spacing:.14em;text-transform:none;color:#8a7358;margin-top:6px;font-weight:normal">Нажмите на имя — откроется карточка персонажа</small></h3>
+    <div class="gloss rv">
+      <article class="fcard person rv">
+        <button class="fhead" aria-expanded="false">
+          <span><span class="ftag">Shanker</span><span class="ftitle">Шанкер (Шэтэнкер)</span><span class="fteaser">Лондонский знакомый Страйка, человек с сомнительным настоящим и надёжный, когда нужен след.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/x_shanker.jpg" alt="Иллюстрация: ночной переулок — территория, где Шанкер чувствует себя дома." loading="lazy"><span class="fcap">Иллюстрация: ночной переулок — территория, где Шанкер чувствует себя дома.</span></figure>
+          <div class="fdetail"><p>Знакомый Страйка ещё с армейских времён: человек с сомнительным настоящим, связями в криминальном мире и странной преданностью. Он появляется, когда нужно найти того, кто не хочет быть найден, — и исчезает, когда его услуги больше не нужны.</p><p>В сериале его играет Бен Кромптон; Шанкер — один из немногих, кто называет Страйка «Бансеном».</p></div>
+        </div></div></div>
+      </article>
+      <article class="fcard person rv">
+        <button class="fhead" aria-expanded="false">
+          <span><span class="ftag">Pat Chauncey</span><span class="ftitle">Пэт Чонси</span><span class="fteaser">Офис-менеджер агентства: приходит в третьей книге и наводит порядок в бумагах и в жизни.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/x_office.jpg" alt="Иллюстрация: контора с картотекой — порядок, который принесла Пэт." loading="lazy"><span class="fcap">Иллюстрация: контора с картотекой — порядок, который принесла Пэт.</span></figure>
+          <div class="fdetail"><p>Офис-менеджер агентства: приходит в третьей книге и наводит порядок в бумагах, расписании и в самой конторе. Ворчит, следит за счетами и по-своему привязывается к обоим детективам.</p><p>В сериале её играет Рут Шин.</p></div>
+        </div></div></div>
+      </article>
+      <article class="fcard person rv">
+        <button class="fhead" aria-expanded="false">
+          <span><span class="ftag">Sam Barclay</span><span class="ftitle">Сэм Баркли</span><span class="fteaser">Подручный детектив, взявший на себя наружное наблюдение и не только.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/x_surveillance.jpg" alt="Иллюстрация: наблюдение с крыши — работа, которой занимается Баркли." loading="lazy"><span class="fcap">Иллюстрация: наблюдение с крыши — работа, которой занимается Баркли.</span></figure>
+          <div class="fdetail"><p>Подручный детектив, который берёт на себя наружное наблюдение: смены у чужих домов, съёмка, проверка алиби. Один из немногих сотрудников, кто прошёл с агентством все этапы его роста.</p><p>В сериале — Джек Гринлис.</p></div>
+        </div></div></div>
+      </article>
+      <article class="fcard person rv">
+        <button class="fhead" aria-expanded="false">
+          <span><span class="ftag">Charlotte Campbell</span><span class="ftitle">Шарлотта Кэмпбелл</span><span class="fteaser">Любовь и травма Страйка: сложные многолетние отношения, закончившиеся в начале цикла.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/x_family.jpg" alt="Иллюстрация: фотография в рамке — прошлое, которое не отпускает." loading="lazy"><span class="fcap">Иллюстрация: фотография в рамке — прошлое, которое не отпускает.</span></figure>
+          <div class="fdetail"><p>Любовь и травма Страйка: десять лет сложных отношений, которые закончились прямо перед событиями первой книги. Шарлотта — единственная, кто зовёт его «Блю» (второе имя — Блю).</p><p>В сериале её играет Наташа О’Киффи.</p></div>
+        </div></div></div>
+      </article>
+      <article class="fcard person rv">
+        <button class="fhead" aria-expanded="false">
+          <span><span class="ftag">Jonny Rokeby</span><span class="ftitle">Джонни Рокби</span><span class="fteaser">Отец, который почти не участвовал в жизни сына, зато охотно превращал его в сюжет собственных интервью.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/x_shelf.jpg" alt="Иллюстрация: книжная полка — здесь закончилась карьера рок-звезды и началась биография сына." loading="lazy"><span class="fcap">Иллюстрация: книжная полка — здесь закончилась карьера рок-звезды и началась биография сына.</span></figure>
+          <div class="fdetail"><p>Отец Страйка, вокалист The Deadbeats, один из самых известных рок-музыкантов страны. Сына он публично не признавал, зато охотно превращал его в сюжет собственных интервью.</p><p>Ирония в том, что Страйк вырос без отца и без денег — и стал единственным в семье, кто зарабатывает на жизнь собственным умом.</p></div>
+        </div></div></div>
+      </article>
+      <article class="fcard person rv">
+        <button class="fhead" aria-expanded="false">
+          <span><span class="ftag">Leda Strike</span><span class="ftitle">Леда Страйк</span><span class="fteaser">Мать, «супергруппи», талантливая и разрушительная; её смерть до сих пор не отпускает героя.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/x_window.jpg" alt="Иллюстрация: ночная комната — мир, в котором жила Леда." loading="lazy"><span class="fcap">Иллюстрация: ночная комната — мир, в котором жила Леда.</span></figure>
+          <div class="fdetail"><p>Мать Страйка, модель и «супергруппи»: талантливая, обаятельная и разрушительная. Она умерла от передозировки, когда сыну было пятнадцать; Страйк до сих пор подозревает, что к её смерти причастен её муж Джефф Уиттакер.</p><p>В сериале её играет Кирстон Уэринг.</p></div>
+        </div></div></div>
+      </article>
+      <article class="fcard person rv">
+        <button class="fhead" aria-expanded="false">
+          <span><span class="ftag">Ted &amp; Joan Nancarrow</span><span class="ftitle">Тед и Джоан Нанкарроу</span><span class="fteaser">Дядя и тётя в Корнуолле — единственное место, где Страйк был просто ребёнком.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/x_cornwall.jpg" alt="Иллюстрация: корнуоллский дом — единственное место, где Страйк был просто ребёнком." loading="lazy"><span class="fcap">Иллюстрация: корнуоллский дом — единственное место, где Страйк был просто ребёнком.</span></figure>
+          <div class="fdetail"><p>Дядя и тётя в Корнуолле, приютившие Страйка, когда матери не было рядом. Их дом — единственное место, где он был просто ребёнком, а не сыном рок-звезды и не «трудным» подростком.</p><p>В сериале Теда играет Иан Редфорд.</p></div>
+        </div></div></div>
+      </article>
+      <article class="fcard person rv">
+        <button class="fhead" aria-expanded="false">
+          <span><span class="ftag">Ilsa &amp; Nick Herbert</span><span class="ftitle">Илза и Ник Герберт</span><span class="fteaser">Друзья, известные с университета; их дом — место, где можно упасть и встать.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/x_office.jpg" alt="Иллюстрация: рабочий стол с бумагами — друзья, у которых можно переждать бурю." loading="lazy"><span class="fcap">Иллюстрация: рабочий стол с бумагами — друзья, у которых можно переждать бурю.</span></figure>
+          <div class="fdetail"><p>Друзья ещё с университета: Ник — врач, Илза — его жена. Их дом — место, где Страйк может упасть и встать, а Илза при этом ещё и подрабатывает в агентстве.</p><p>В сериале Илзу играет Кейтлин Иннес Эдвардс.</p></div>
+        </div></div></div>
+      </article>
+      <article class="fcard person rv">
+        <button class="fhead" aria-expanded="false">
+          <span><span class="ftag">Police</span><span class="ftitle">Ванесса Экуэнси и DI Уордл</span><span class="fteaser">Полиция, с которой агентство то сотрудничает, то пикируется.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/x_police.jpg" alt="Иллюстрация: полицейский участок — вечная формула «сотрудничаем, но не доверяем»." loading="lazy"><span class="fcap">Иллюстрация: полицейский участок — вечная формула «сотрудничаем, но не доверяем».</span></figure>
+          <div class="fdetail"><p>Полиция, с которой агентство то сотрудничает, то пикируется: сержант Ванесса Экуэнси и детектив Эрик Уордл. Именно они первыми узнают, что частный детектив иногда видит больше, чем официальное следствие.</p></div>
+        </div></div></div>
+      </article>
+      <article class="fcard person rv">
+        <button class="fhead" aria-expanded="false">
+          <span><span class="ftag">Matthew Cunliffe</span><span class="ftitle">Мэтью Канлифф</span><span class="fteaser">Бухгалтер, жених и муж Робин, который не выдержал её работы.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/x_family.jpg" alt="Иллюстрация: семейный снимок — брак, который не выдержал работы Робин." loading="lazy"><span class="fcap">Иллюстрация: семейный снимок — брак, который не выдержал работы Робин.</span></figure>
+          <div class="fdetail"><p>Бухгалтер, жених и муж Робин. Он не выдержал её работы: ночные смены, опасность, постоянное отсутствие — и ревность к Страйку, в которой было больше правды, чем ему хотелось.</p><p>В сериале — Керр Логан.</p></div>
+        </div></div></div>
+      </article>
+      <article class="fcard person rv">
+        <button class="fhead" aria-expanded="false">
+          <span><span class="ftag">Lucy</span><span class="ftitle">Луси</span><span class="fteaser">Сводная сестра Страйка: семья, дети, попытки собрать то, что мать и отец разбросали.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/x_cornwall.jpg" alt="Иллюстрация: дом в Корнуолле — семья, которую Люси пытается собрать заново." loading="lazy"><span class="fcap">Иллюстрация: дом в Корнуолле — семья, которую Люси пытается собрать заново.</span></figure>
+          <div class="fdetail"><p>Сводная сестра Страйка: семья, дети, попытки собрать то, что мать и отец разбросали. Единственная, кто зовёт его «Стик» и кто всерьёз обижается, когда он пропадает на месяцы.</p></div>
+        </div></div></div>
+      </article>
+      <article class="fcard person rv">
+        <button class="fhead" aria-expanded="false">
+          <span><span class="ftag">Midge Greenstreet</span><span class="ftitle">Мидж Гринстрит</span><span class="fteaser">Сотрудница агентства новой волны — ещё один результат роста конторы.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/x_surveillance.jpg" alt="Иллюстрация: наблюдение — новая волна сотрудников агентства." loading="lazy"><span class="fcap">Иллюстрация: наблюдение — новая волна сотрудников агентства.</span></figure>
+          <div class="fdetail"><p>Сотрудница агентства новой волны: результат того, что контора выросла из одной комнаты в настоящую фирму с расписанием смен и штатом наблюдателей.</p><p>В сериале её играет Тупеле Доргу.</p></div>
+        </div></div></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= КНИГИ ================= -->
+  <section id="books">
+    <p class="eyebrow">Глава III</p>
+    <h2>Восемь дел — и девятое на подходе<span class="sm">Хронология романов · нажмите на книгу, чтобы открыть подробности</span></h2>
+    <div class="ornament"><svg viewBox="0 0 40 20" aria-hidden="true"><path d="M20 2c4 6 8 8 16 8-8 0-12 2-16 8-4-6-8-8-16-8 8 0 12-2 16-8z" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="20" cy="10" r="2" fill="currentColor"/></svg></div>
+
+    <div class="books" style="align-items:start">
+      <article class="book rv">
+        <div class="ill"><span class="num bnum">1</span><img src="img/cuckoo.jpg" alt="Иллюстрация: ночной Мейфэр с фонарём и падающим пером"></div>
+        <div class="body">
+          <button class="bookhead" aria-expanded="false">
+          <span class="year">2013</span>
+          <h3>Зов кукушки</h3>
+          <p>Супермодель Лула Лэндри падает с балкона в Мейфэре. Полиция считает это самоубийством, а детектив с долгами и шатким бизнесом по просьбе брата погибшей начинает задавать вопросы.</p>
+          
+            <span style="display:flex;align-items:center;gap:8px"><span class="meta"><span>464 стр.</span><span class="screen">Экранизация</span></span><span class="chev meta-chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></span>
+          </button>
+          <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+            
+            <div class="fdetail"><p>Дело начинается с падения: супермодель Лула Лэндри погибает под балконом своего дома в Мейфэре, и полиция закрывает дело как самоубийство. Страйк берётся за работу по просьбе брата погибшей — и получает то, чего у него давно не было: деньги, доступ и повод не думать о собственных долгах.</p><p>Здесь же появляется Робин: в первый день она находит ошибку в деле, которое он считал закрытым.</p><div class="fstats"><span>Лула Лэндри</span><span>дебют Робин</span><span>Мейфэр</span></div></div>
+          </div></div></div>
+        </div>
+      </article>
+
+      <article class="book rv">
+        <div class="ill"><span class="num bnum">2</span><img src="img/silkworm.jpg" alt="Иллюстрация: письменный стол с рукописью, чернилами и мотыльком"></div>
+        <div class="body">
+          <button class="bookhead" aria-expanded="false">
+          <span class="year">2014</span>
+          <h3>Шелкопряд</h3>
+          <p>Писатель Оуэн Куайн исчезает, а его жену просят его найти. Тело автора обнаруживают выставленным в точности как в сцене из его ещё не опубликованной рукописи — и это самая литературная смерть в цикле.</p>
+          
+            <span style="display:flex;align-items:center;gap:8px"><span class="meta"><span>454 стр.</span><span class="screen">Экранизация</span></span><span class="chev meta-chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></span>
+          </button>
+          <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+            
+            <div class="fdetail"><p>Писатель Оуэн Куайн исчезает — и его жена просит детективов его найти. Рукопись, которую он писал, — злая сатира на лондонский издательский мир, где почти у каждого есть узнаваемый прототип.</p><p>Тело находят выставленным в точности как в сцене из этой ещё не изданной книги. Самая «литературная» вещь цикла: алхимия, якобинская трагедия и вопрос, кто на самом деле написал чужой роман.</p><div class="fstats"><span>17 ч 16 мин аудио</span><span>British Book Award</span><span>издательский мир</span></div></div>
+          </div></div></div>
+        </div>
+      </article>
+
+      <article class="book rv">
+        <div class="ill"><span class="num bnum">3</span><img src="img/career.jpg" alt="Иллюстрация: рок-концерт с силуэтом гитариста и амплифайерами"></div>
+        <div class="body">
+          <button class="bookhead" aria-expanded="false">
+          <span class="year">2015</span>
+          <h3>На службе зла</h3>
+          <p>Агентству присылают отрезанную человеческую ногу и цитату из песни Blue Öyster Cult. Личные дела подозреваемых тщательно изучаются для того, чтобы найти убийцу, который выстраивает свой «вклад в карьеру зла».</p>
+          
+            <span style="display:flex;align-items:center;gap:8px"><span class="meta"><span>512 стр.</span><span class="screen">Экранизация</span></span><span class="chev meta-chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></span>
+          </button>
+          <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+            
+            <div class="fdetail"><p>В агентство присылают отрезанную человеческую ногу и записку с цитатой из песни Blue Öyster Cult. Дело становится личным: улики ведут к людям из прошлого и Страйка, и Робин.</p><p>Впервые повествование идёт и от лица убийцы — самая напряжённая книга серии. Здесь же Робин становится партнёром-стажёром.</p><div class="fstats"><span>Theakston Old Peculier</span><span>два рассказчика</span><span>партнёр-стажёр</span></div></div>
+          </div></div></div>
+        </div>
+      </article>
+
+      <article class="book rv">
+        <div class="ill"><span class="num bnum">4</span><img src="img/lethal.jpg" alt="Иллюстрация: Уффингтонская белая лошадь на холме"></div>
+        <div class="body">
+          <button class="bookhead" aria-expanded="false">
+          <span class="year">2018</span>
+          <h3>Смертельная белизна</h3>
+          <p>В контору врывается молодой человек с психическим расстройством и рассказом о задушенном ребёнке, которого он видел в детстве. Клубок приводит героев к Белой лошади Уффингтона, к старой политике и к шантажу, тянущемуся с прошлого века.</p>
+          
+            <span style="display:flex;align-items:center;gap:8px"><span class="meta"><span>656 стр.</span><span class="screen">Экранизация</span></span><span class="chev meta-chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></span>
+          </button>
+          <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+            
+            <div class="fdetail"><p>В контору врывается молодой человек с психическим расстройством и рассказом о задушенном ребёнке, которого он видел в детстве. Он не помнит деталей, но помнит саван — и это оказывается ключом.</p><p>Клубок приводит к Белой лошади Уффингтона, к старой политике, скачкам и шантажу из прошлого века. Самая «английская» книга цикла — про землю, память и деньги.</p><div class="fstats"><span>656 стр.</span><span>Уффингтон</span><span>Goodreads Choice</span></div></div>
+          </div></div></div>
+        </div>
+      </article>
+
+      <article class="book rv">
+        <div class="ill"><span class="num bnum">5</span><img src="img/troubled.jpg" alt="Иллюстрация: кабинет викторианского врача с астрологическими таблицами"></div>
+        <div class="body">
+          <button class="bookhead" aria-expanded="false">
+          <span class="year">2020</span>
+          <h3>Дурная кровь</h3>
+          <p>Холодное дело 1974 года: исчезла врач Марго Бэмборо, оставив расчерченную звёздную карту. Сорок лет спустя Страйк и Робин возвращаются к старым фотографиям, гороскопам, показаниям свидетелей и убийце, который так и не был найден.</p>
+          
+            <span style="display:flex;align-items:center;gap:8px"><span class="meta"><span>944 стр.</span><span class="screen">Экранизация</span></span><span class="chev meta-chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></span>
+          </button>
+          <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+            
+            <div class="fdetail"><p>Холодное дело 1974 года: исчезла врач Марго Бэмборо, оставив расчерченную звёздную карту и список подозреваемых. Сорок лет спустя её дочь просит найти хотя бы тело.</p><p>944 страницы, гороскопы, показания свидетелей, серийный убийца за решёткой и одна из самых мрачных развязок цикла — без потери человечности.</p><div class="fstats"><span>944 стр.</span><span>дело 1974 года</span><span>Gold Dagger 2021</span></div></div>
+          </div></div></div>
+        </div>
+      </article>
+
+      <article class="book rv">
+        <div class="ill"><span class="num bnum">6</span><img src="img/inkheart.jpg" alt="Иллюстрация: чернильное анатомическое сердце и силуэт вороновой птицы"></div>
+        <div class="body">
+          <button class="bookhead" aria-expanded="false">
+          <span class="year">2022</span>
+          <h3>Чернильно-чёрное сердце</h3>
+          <p>Создательницу культового мультфильма травят в интернет-дискуссии, среди аватаров и анонимов. Самый длинный роман цикла и самый опасный вызов для Робин — стать одним из этих аватаров.</p>
+          
+            <span style="display:flex;align-items:center;gap:8px"><span class="meta"><span>1024 стр.</span><span class="screen">Экранизация</span></span><span class="chev meta-chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></span>
+          </button>
+          <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+            
+            <div class="fdetail"><p>Создательницу культового мультфильма травят в интернете: фанаты, анонимы, аватары. Когда её убивают, Страйк и Робин входят в мир, где у людей нет лиц, — самый неудобный мир в цикле.</p><p>1 024 страницы; часть текста — переписка и посты внутри игры. Здесь имя Робин появляется на двери агентства.</p><div class="fstats"><span>1 024 стр.</span><span>интернет-травля</span><span>имя на двери</span></div></div>
+          </div></div></div>
+        </div>
+      </article>
+
+      <article class="book rv">
+        <div class="ill"><span class="num bnum">7</span><img src="img/grave.jpg" alt="Иллюстрация: удалённая ферма с часовней и каменным кругом"></div>
+        <div class="body">
+          <button class="bookhead" aria-expanded="false">
+          <span class="year">2023</span>
+          <h3>Бегущая могила</h3>
+          <p>Отец просит вытащить сына из «Всеобщей гуманитарной церкви». Робин уходит в общину под прикрытием, а за её пределами остаётся Страйк — с вопросом, за который слишком дорого платить.</p>
+          
+            <span style="display:flex;align-items:center;gap:8px"><span class="meta"><span>960 стр.</span><span class="screen">7-й сезон</span></span><span class="chev meta-chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></span>
+          </button>
+          <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+            
+            <div class="fdetail"><p>Отец просит вытащить сына из «Всеобщей гуманитарной церкви» — общины, которая снаружи выглядит благотворительностью, а внутри держит людей страхом, трудом и «духовным» насилием.</p><p>Робин уходит туда под прикрытием, а за пределами общины остаётся Страйк. Книга-поворот: после неё отношения героев уже не прежние.</p><div class="fstats"><span>960 стр.</span><span>под прикрытием</span><span>34 ч 13 мин аудио</span></div></div>
+          </div></div></div>
+        </div>
+      </article>
+
+      <article class="book rv">
+        <div class="ill"><span class="num bnum">8</span><img src="img/hallmarked.jpg" alt="Иллюстрация: ювелирная мастерская, клейма, лупа и серебряная чаша"></div>
+        <div class="body">
+          <button class="bookhead" aria-expanded="false">
+          <span class="year">2025</span>
+          <h3>Человек с клеймом</h3>
+          <p>Расчленённый труп в хранилище лондонской лавки серебра у Фримасонс-холла. Серебро, клейма, Иронбридж и остров Сарк — и разговор о чувствах, который откладывать больше некуда.</p>
+          
+            <span style="display:flex;align-items:center;gap:8px"><span class="meta"><span>912 стр.</span><span>не экранизирован</span></span><span class="chev meta-chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></span>
+          </button>
+          <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+            
+            <div class="fdetail"><p>Расчленённый труп находят в хранилище лондонской лавки серебра рядом с Фримасонс-холлом. Дальше — клейма, серебро, Иронбридж, остров Сарк и связи, ведущие к ложам.</p><p>912 страниц — и разговор, который герои откладывали восемь книг.</p><div class="fstats"><span>912 стр.</span><span>2 сентября 2025</span><span>Сарк и Иронбридж</span></div></div>
+          </div></div></div>
+        </div>
+      </article>
+
+      <article class="book rv upcoming" style="grid-column:1/-1">
+        <div class="ill"><span class="num bnum">9</span><img src="img/anon.jpg" alt="Иллюстрация: неизвестный автор в шляпе с лицом, скрытым тенью" style="object-position:50% 18%"></div>
+        <div class="body">
+          <span class="year">Анонс · 13 февраля 2026</span>
+          <h3>Sleep Tight, Evangeline</h3>
+          <p>Джоан Роулинг объявила название девятой книги в личном сообщении — с напоминанием не забыть запятую в названии. Писательница не раз говорила, что хочет закончить цикл на десяти книгах, так что впереди ещё два дела. Даты релиза пока нет: книга пишется.</p>
+          <p class="note">Что обсуждают читатели: название с внутренней пунктуацией — первое такое в цикле; «Эванджелина» отсылает и к поэме Лонгфелло, и к песне 2014 года с тем же заглавием, а сама книга, по словам автора, — предпоследняя.</p>
+          <span class="meta"><span>Рукопись</span><span>дата релиза не объявлена</span></span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= СЕРИАЛ ================= -->
+  <section id="series">
+    <p class="eyebrow">Глава IV</p>
+    <h2>Лондон, камера, дождь<span class="sm">Семь сезонов BBC One · кадры и раскрывающиеся карточки</span></h2>
+    <div class="ornament"><svg viewBox="0 0 40 20" aria-hidden="true"><path d="M20 2c4 6 8 8 16 8-8 0-12 2-16 8-4-6-8-8-16-8 8 0 12-2 16-8z" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="20" cy="10" r="2" fill="currentColor"/></svg></div>
+
+    <div class="gallery">
+      <figure class="shot rv"><img src="img/tv_desk.jpg" alt="Кадр сериала: Страйк и Робин читают документы у окна"><figcaption><b>Кадр.</b> Страйк и Робин в конторе: документы читаются стоя, у окна — света из окна только и хватает.</figcaption></figure>
+      <figure class="shot rv"><img src="img/tv_street.jpg" alt="Кадр сериала: Робин Эллакотт и Корморан Страйк идут по улице"><figcaption><b>Кадр.</b> Робин возвращается на улицу — там её лучшие идеи и главные открытия.</figcaption></figure>
+      <figure class="shot rv"><img src="img/tv_strike.jpg" alt="Кадр сериала: Том Бёрк в роли Страйка на улице"><figcaption><b>Кадр.</b> Том Бёрк в образе Страйка: пальто, щетина и взгляд человека, который всё уже понял.</figcaption></figure>
+      <figure class="shot rv"><img src="img/tv_robin.jpg" alt="Кадр сериала: Холлидей Грейнджер и Том Бёрк на улице"><figcaption><b>Кадр.</b> Робин и Страйк: рабочий разговор, который давно стал чем-то большим.</figcaption></figure>
+      <figure class="shot rv"><img src="img/tv_grave.jpg" alt="Постер 7-го сезона сериала «Бегущая могила»"><figcaption><b>Афиша.</b> Седьмой сезон «Бегущая могила» — премьера 6 декабря 2026 года.</figcaption></figure>
+      <figure class="shot rv"><img src="img/ph_denmark.jpg" alt="Фото: Денмарк-стрит в Лондоне"><figcaption><b>Локация.</b> Денмарк-стрит сегодня: гитарные магазины, вывески и та самая чёрная дверь, куда поднимается Страйк.</figcaption></figure>
+    </div>
+
+    <div class="grid-2" style="margin-top:28px">
+      <div class="fact rv acc" style="padding:0">
+        <button class="fhead fhead-plain" aria-expanded="false" style="padding:24px 24px 20px">
+          <span><span class="tagline">Форма</span><span class="ftitle" style="font-size:1.18rem">Один роман — один сезон</span><span class="fteaser">19 эпизодов, шесть сезонов и одна книга на каждый.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/tv_desk.jpg" alt="Фото: Страйк и Робин за чтением документов — кадр сериала BBC." loading="lazy"><span class="fcap">Фото: Страйк и Робин за чтением документов — кадр сериала BBC.</span></figure>
+          <div class="fdetail"><p>Первый сезон («Зов кукушки») вышел 27 августа 2017 года: три эпизода, затем по три-четыре на книгу. К сегодняшнему дню — шесть сезонов и 19 эпизодов, каждый по 57–59 минут.</p>
+            <p>За кадром стояли режиссёры Майкл Кейллор, Кирон Хоукс, Чарльз Старридж и Сьюзен Талли; первый сезон писал Бен Ричардс, дальше — Том Эдж. Седьмой сезон, «Бегущая могила», выходит 6 декабря 2026 года.</p><div class="fstats"><span>6 сезонов</span><span>19 эпизодов</span><span>первый — 27.08.2017</span></div></div>
+        </div></div></div>
+      </div>
+      <div class="fact rv acc" style="padding:0">
+        <button class="fhead fhead-plain" aria-expanded="false" style="padding:24px 24px 20px">
+          <span><span class="tagline">Голос</span><span class="ftitle" style="font-size:1.18rem">«I Walk Beside You»</span><span class="fteaser">Заглавная тема в исполнении Бет Роули и музыка Эдриана Джонстона.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/tv_grave.jpg" alt="Фото: афиша седьмого сезона «Бегущая могила»." loading="lazy"><span class="fcap">Фото: афиша седьмого сезона «Бегущая могила».</span></figure>
+          <div class="fdetail"><p>Заглавную песню исполняет Бет Роули, музыку пишет Эдриан Джонстон. Саундтрек здесь — почти отдельный персонаж: тишина, гул города, гитара на старых улицах.</p>
+            <p>Лондон в кадре снят не «открыточно»: дворы, лестницы, узкие лестничные клетки, кабинеты — операторы Гарри Шоу и Майя Жамойда строят атмосферу на свете из окон и фонарей, а не на панорамах.</p><div class="fstats"><span>Beth Rowley</span><span>Adrian Johnston</span><span>лондонские дворы</span></div></div>
+        </div></div></div>
+      </div>
+      <div class="fact rv acc" style="padding:0">
+        <button class="fhead fhead-plain" aria-expanded="false" style="padding:24px 24px 20px">
+          <span><span class="tagline">Деталь</span><span class="ftitle" style="font-size:1.18rem">Денмарк-стрит — настоящая</span><span class="fteaser">Улица гитарных магазинов в Сохо, где живёт вымышленное агентство.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/ph_denmark.jpg" alt="Фото: Денмарк-стрит, магазин Hanks — улица музыкальных магазинов в Сохо." loading="lazy"><span class="fcap">Фото: Денмарк-стрит, магазин Hanks — улица музыкальных магазинов в Сохо.</span></figure>
+          <div class="fdetail"><p>Офис Страйка автор поселила над клубом 12 Bar Club на реальной улице Денмарк-стрит — той самой, где с 1950-х селились музыкальные магазины, студии и издатели. Вход описан как «невзрачная чёрная дверь слева от 12 Bar Café».</p>
+            <p>Ирония в том, что отец героя — рок-звезда, а сам он живёт над баром на улице, откуда начиналась история лондонского рока, и зарабатывает на слежке за неверными мужьями.</p><div class="fstats"><span>Сохо</span><span>12 Bar Club</span><span>реальный адрес</span></div></div>
+        </div></div></div>
+      </div>
+      <div class="fact rv acc" style="padding:0">
+        <button class="fhead fhead-plain" aria-expanded="false" style="padding:24px 24px 20px">
+          <span><span class="tagline">Масштаб</span><span class="ftitle" style="font-size:1.18rem">Больше, чем детектив</span><span class="fteaser">20 миллионов копий, 43 языка, 50+ стран.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/ph_books.jpg" alt="Фото: обложки серии — все тома подписаны Robert Galbraith." loading="lazy"><span class="fcap">Фото: обложки серии — все тома подписаны Robert Galbraith.</span></figure>
+          <div class="fdetail"><p>К февралю 2024 года романы цикла разошлись тиражом более 20 миллионов экземпляров и издавались более чем в 50 странах на 43 языках, включая русский.</p>
+            <p>Сериал на BBC One идёт с 2017 года и в международном прокате известен как <i>C. B. Strike</i>. Аудиокниги читает Роберт Гленистер — один голос на всю серию.</p><div class="fstats"><span>20 000 000+ копий</span><span>50+ стран</span><span>BBC One с 2017</span></div></div>
+        </div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ФАКТЫ ================= -->
+  <section id="facts">
+    <p class="eyebrow">Глава V</p>
+    <h2>Двенадцать фактов на память<span class="sm">Нажмите на карточку — внутри продолжение и иллюстрация</span></h2>
+    <div class="ornament"><svg viewBox="0 0 40 20" aria-hidden="true"><path d="M20 2c4 6 8 8 16 8-8 0-12 2-16 8-4-6-8-8-16-8 8 0 12-2 16-8z" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="20" cy="10" r="2" fill="currentColor"/></svg></div>
+
+    <div class="deck-tools">
+      <button id="toggleAll" aria-controls="factdeck">Раскрыть все карточки</button>
+    </div>
+
+    <div class="factdeck" id="factdeck">
+      <article class="fcard rv">
+        <button class="fhead" aria-expanded="false">
+          <span class="n">1</span>
+          <span><span class="ftag">Мистификация</span><span class="ftitle">Псевдоним — не маркетинг</span><span class="fteaser">Тираж 1 500 экземпляров, четыре месяца тишины и один звонок журналиста.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/fact_mask.jpg" alt="Иллюстрация: запечатанный конверт с сургучной печатью — так выглядела тайна до 13 июля 2013 года." loading="lazy">
+              <span class="fcap">Иллюстрация: запечатанный конверт с сургучной печатью — так выглядела тайна до 13 июля 2013 года.</span></figure>
+          <div class="fdetail">
+            <p>К 13 июля 2013 года «Зов кукушки» продался тиражом около 1 500 экземпляров в твёрдой обложке — плюс примерно 7 000 цифровых, аудио- и библиотечных копий. Для дебюта это немного, для тайны — идеально: книгу читали не из-за имени, а потому что она хороша.</p>
+            <p>Роулинг настаивала: это не пиар-ход. «Если бы продажи были для меня главным, я бы с самого начала писала под своим именем и с максимальной помпой». После разоблачения роман поднялся с 4 709-го места на первое в рейтинге Amazon — и допечатывался с новой строчкой в биографии автора.</p>
+            <div class="fstats"><span>~1 500 экз. за 4 месяца</span><span>4 709 → № 1 на Amazon</span><span>13 июля 2013 — разоблачение</span></div>
+          </div>
+        </div></div></div>
+      </article>
+
+      <article class="fcard rv">
+        <button class="fhead" aria-expanded="false">
+          <span class="n">2</span>
+          <span><span class="ftag">Маскировка</span><span class="ftitle">«Уважительная причина» не появляться на публике</span><span class="fteaser">Военное прошлое — не только биография, но и щит от фотографов.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/fact_desk.jpg" alt="Иллюстрация: пишущая машинка, рукопись и сигарета — рабочий вечер человека, которого никто не видел." loading="lazy">
+              <span class="fcap">Иллюстрация: пишущая машинка, рукопись и сигарета — рабочий вечер человека, которого никто не видел.</span></figure>
+          <div class="fdetail">
+            <p>В биографии «Роберта Гэлбрейта» значилось: бывший офицер Королевской военной полиции, служил в Афганистане, поэтому не даёт интервью и не публикует фотографий. Это была не ложь во спасение, а продуманная конструкция — «твёрдая причина» держаться в тени.</p>
+            <p>Издатель честно указывал на обложке, что имя — псевдоним. Читатели и критики решили, что скрывается бывший государственный служащий — примерно как у Джона Ле Карре, который работал в MI6 и тоже не мог открывать лицо. Никто не искал за маской женщину.</p>
+            <div class="fstats"><span>SIB · Королевская военная полиция</span><span>Афганистан — по легенде</span><span>0 фотографий автора</span></div>
+          </div>
+        </div></div></div>
+      </article>
+
+      <article class="fcard rv">
+        <button class="fhead" aria-expanded="false">
+          <span class="n">3</span>
+          <span><span class="ftag">Имя</span><span class="ftitle">Роберт, Элла и отброшенные инициалы</span><span class="fteaser">Сенатор, детская мечта и один вариант, от которого пришлось отказаться.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/ph_books.jpg" alt="Фото: книжная серия на полке — все тома подписаны Robert Galbraith и после разоблачения имя не меняли." loading="lazy">
+              <span class="fcap">Фото: книжная серия на полке — все тома подписаны Robert Galbraith и после разоблачения имя не меняли.</span></figure>
+          <div class="fdetail">
+            <p>«Роберт» — одно из любимых мужских имён писательницы и дань уважения сенатору Роберту Ф. Кеннеди, которого она называет своим героем. Заодно имя не встречалось ни в «Поттере», ни в «Случайной вакансии».</p>
+            <p>«Гэлбрейт» пришёл из детства: девочка очень хотела, чтобы её звали Элла Гэлбрейт, и до сих пор не знает, откуда взялась эта фамилия. Был и третий вариант — подписываться «Л. А. Гэлбрейт», но писательница вовремя сообразила, что инициалы слишком прозрачно намекают на «Дж. К. Роулинг».</p>
+            <div class="fstats"><span>Роберт Ф. Кеннеди</span><span>«Элла Гэлбрейт»</span><span>Л. А. — отброшено</span></div>
+            <p class="fquote">«Роберт Ф. Кеннеди — мой герой, и, к счастью, я не использовала это имя в „Поттере“». — Дж. К. Роулинг</p>
+          </div>
+        </div></div></div>
+      </article>
+
+      <article class="fcard rv">
+        <button class="fhead" aria-expanded="false">
+          <span class="n">4</span>
+          <span><span class="ftag">Разоблачение</span><span class="ftitle">Слишком уверенный дебют</span><span class="fteaser">Критики сравнили новичка с П. Д. Джеймс — и кто-то задал неудобный вопрос.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/fact_news.jpg" alt="Иллюстрация: газетные полосы, лупа и красная нить — как выглядело расследование журналистов." loading="lazy">
+              <span class="fcap">Иллюстрация: газетные полосы, лупа и красная нить — как выглядело расследование журналистов.</span></figure>
+          <div class="fdetail">
+            <p>Роман хвалили: «уверенный, зрелый, атмосферный». Слишком зрелый для дебютанта с армейским прошлым. Журналисты <i>The Sunday Times</i> заметили совпадения: тот же литературный агент, то же издательство, что у Роулинг. А в Twitter пользователь под ником Judith Callegari прямо написал, кто скрывается за псевдонимом; аккаунт вскоре исчез, но вопрос уже прозвучал.</p>
+            <p>13 июля 2013 года газета задала издателю прямой вопрос — и получила подтверждение. Сама писательница призналась, что хотела сохранить тайну подольше: «Быть Робертом Гэлбрейтом было настолько освобождающим опытом».</p>
+            <div class="fstats"><span>13 июля 2013</span><span>The Sunday Times</span><span>Твит Judith Callegari</span></div>
+            <p class="fquote">«Мне хотелось вернуться к началу писательской карьеры в новом жанре — работать без хайпа и ожиданий». — Дж. К. Роулинг</p>
+          </div>
+        </div></div></div>
+      </article>
+
+      <article class="fcard rv">
+        <button class="fhead" aria-expanded="false">
+          <span class="n">5</span>
+          <span><span class="ftag">Редактор</span><span class="ftitle">Человек, который «проговорился» вслепую</span><span class="fteaser">Фраза редактора, которая решила выбор мужского имени.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/fact_ika.jpg" alt="Иллюстрация: раскрытая книга сказок на столе — «Икабог» тоже вышел под именем Гэлбрейта." loading="lazy">
+              <span class="fcap">Иллюстрация: раскрытая книга сказок на столе — «Икабог» тоже вышел под именем Гэлбрейта.</span></figure>
+          <div class="fdetail">
+            <p>Редактор читал рукопись, не зная, кто автор. Позже он признался: «Я никогда бы не подумал, что это написала женщина». Роулинг восприняла это как профессиональный комплимент и как подтверждение: «Похоже, мне удалось успешно настроиться на внутреннего мужика».</p>
+            <p>Псевдоним пригодился и за пределами детектива: под именем Роберта Гэлбрейта в 2020 году вышел «Икабог» — сказка, которую писательница читала своим детям ещё в 1990-х и отдала на благотворительность.</p>
+            <div class="fstats"><span>«Икабог» — 2020</span><span>сказка для своих детей</span><span>благотворительные отчисления</span></div>
+          </div>
+        </div></div></div>
+      </article>
+
+      <article class="fcard rv">
+        <button class="fhead" aria-expanded="false">
+          <span class="n">6</span>
+          <span><span class="ftag">Цифры</span><span class="ftitle">Двадцать миллионов и 43 языка</span><span class="fteaser">Скромный дебют, который стал мировым сериалом.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/ph_denmark.jpg" alt="Фото: Денмарк-стрит — улица гитарных магазинов в Сохо, где живёт вымышленное агентство." loading="lazy">
+              <span class="fcap">Фото: Денмарк-стрит — улица гитарных магазинов в Сохо, где живёт вымышленное агентство.</span></figure>
+          <div class="fdetail">
+            <p>К февралю 2024 года книги цикла разошлись тиражом более 20 миллионов экземпляров. Серию издавали более чем в 50 странах и перевели на 43 языка, включая русский; экранизация идёт на BBC One с 2017 года.</p>
+            <p>Самое длинное дело — «Чернильно-чёрное сердце» (1 024 страницы), самое короткое — «Шелкопряд» (454). В аудиоверсиях все книги читает один голос: актёр Роберт Гленистер, а «Бегущая могила» звучит 34 часа.</p>
+            <div class="fstats"><span>20 000 000+ копий</span><span>50+ стран</span><span>43 языка</span></div>
+          </div>
+        </div></div></div>
+      </article>
+
+      <article class="fcard rv">
+        <button class="fhead" aria-expanded="false">
+          <span class="n">7</span>
+          <span><span class="ftag">Объём</span><span class="ftitle">Рекорд страницы</span><span class="fteaser">От 454 до 1 024 страниц: детектив, который растёт вместе с героями.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/fact_calendar.jpg" alt="Иллюстрация: восемь томов растущей толщины, календарь и часы — двенадцать лет истории." loading="lazy">
+              <span class="fcap">Иллюстрация: восемь томов растущей толщины, календарь и часы — двенадцать лет истории.</span></figure>
+          <div class="fdetail">
+            <p>Объём цикла вырос почти вдвое: «Шелкопряд» — 454 страницы, «Чернильно-чёрное сердце» — 1 024. Вместе с объёмом растёт и время: события первых книг занимают недели, поздних — месяцы.</p>
+            <ul>
+              <li>Четыре романа цикла перевалили за 900 страниц: «Дурная кровь», «Чернильно-чёрное сердце», «Бегущая могила», «Человек с клеймом».</li>
+              <li>Самая короткая книга — «Шелкопряд» (2014), самая длинная — «Чернильно-чёрное сердце» (2022).</li>
+            </ul>
+            <div class="fstats"><span>454 → 1 024 стр.</span><span>12 лет истории</span><span>8 романов</span></div>
+          </div>
+        </div></div></div>
+      </article>
+
+      <article class="fcard rv">
+        <button class="fhead" aria-expanded="false">
+          <span class="n">8</span>
+          <span><span class="ftag">Награды</span><span class="ftitle">Полка премий</span><span class="fteaser">От British Book Award до Gold Dagger — цикл собрал почти все главные детективные награды.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/fact_awards.jpg" alt="Иллюстрация: медаль на ленте, лавровая ветвь и конверт с печатью." loading="lazy">
+              <span class="fcap">Иллюстрация: медаль на ленте, лавровая ветвь и конверт с печатью.</span></figure>
+          <div class="fdetail">
+            <p>Критики и жюри оказались единодушны: «Шелкопряд» получил British Book Award и Goodreads Choice, «На службе зла» — Theakston Old Peculier Crime Novel of the Year, «Смертельная белизна» — снова Goodreads Choice, а «Дурная кровь» — Gold Dagger от Ассоциации детективных писателей.</p>
+            <p>Для серии, начинавшейся как анонимный дебют тиражом в полторы тысячи экземпляров, это неплохой итог.</p>
+            <div class="fstats"><span>British Book Award</span><span>Theakston Old Peculier</span><span>Gold Dagger 2021</span></div>
+          </div>
+        </div></div></div>
+      </article>
+
+      <article class="fcard rv">
+        <button class="fhead" aria-expanded="false">
+          <span class="n">9</span>
+          <span><span class="ftag">Имя героя</span><span class="ftitle">Птица, которая ныряет за добычей</span><span class="fteaser">«Корморан» — это баклан. И это не случайность.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/fact_cormorant.jpg" alt="Иллюстрация: большой баклан на свае — вид, давший герою имя." loading="lazy">
+              <span class="fcap">Иллюстрация: большой баклан на свае — вид, давший герою имя.</span></figure>
+          <div class="fdetail">
+            <p>Корморан, или большой баклан, — морская птица, которая ныряет за рыбой и подолгу сушит крылья на ветру. В романах эту птицу вспоминают, когда речь заходит о самом Страйке: он такой же — тяжёлый, неловкий на земле и безошибочный под водой.</p>
+            <p>Полное имя героя — Корморан Блю Страйк: «Блю» — второе имя, а не фамилия. Друзья и враги зовут его по-разному: Шарлотта — Блю, Шанкер — Бансен, сестра Люси — Стик.</p>
+            <div class="fstats"><span>Phalacrocorax carbo</span><span>прозвища: Блю, Бансен, Стик</span></div>
+          </div>
+        </div></div></div>
+      </article>
+
+      <article class="fcard rv">
+        <button class="fhead" aria-expanded="false">
+          <span class="n">10</span>
+          <span><span class="ftag">Биография</span><span class="ftitle">Нога, которая стала профессией</span><span class="fteaser">Афганистан, протез и агентство, открытое на последние деньги.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/fact_boots.jpg" alt="Иллюстрация: армейские ботинки, жетоны и костыль — снаряжение, оставшееся в прошлом." loading="lazy">
+              <span class="fcap">Иллюстрация: армейские ботинки, жетоны и костыль — снаряжение, оставшееся в прошлом.</span></figure>
+          <div class="fdetail">
+            <p>Страйк служил в Специальном отделе расследований (SIB) британской армии и потерял часть правой ноги в Афганистане. После медицинской комиссии он вернулся в Лондон и в 2008 году открыл детективное агентство — с долгами, без клиентов и с кроватью в мансарде над конторой.</p>
+            <p>К моменту первой книги у него за спиной был разрыв с Шарлоттой Кэмпбелл, десять лет сложных отношений и три клиента, которым нечем платить. Протез и боль — не сюжетный костыль, а постоянный фон: он влияет на то, как герой ходит, сидит, спит и злится.</p>
+            <div class="fstats"><span>SIB · Британия</span><span>Афганистан</span><span>2008 — агентство</span></div>
+          </div>
+        </div></div></div>
+      </article>
+
+      <article class="fcard rv">
+        <button class="fhead" aria-expanded="false">
+          <span class="n">11</span>
+          <span><span class="ftag">Робин</span><span class="ftitle">Женщина, чьё имя появилось на двери</span><span class="fteaser">Временный секретарь, которая стала партнёром.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/tv_robin.jpg" alt="Фото: Холлидей Грейнджер в роли Робин Эллакотт — кадр сериала BBC." loading="lazy">
+              <span class="fcap">Фото: Холлидей Грейнджер в роли Робин Эллакотт — кадр сериала BBC.</span></figure>
+          <div class="fdetail">
+            <p>Робин пришла на Денмарк-стрит в 2010 году как временный секретарь — и в первый же день раскрыла ошибку в деле, которое Страйк считал закрытым. После «Шелкопряда» он предложил ей стать партнёром-стажёром, а к «Чернильно-чёрному сердцу» её имя уже стояло на табличке у двери.</p>
+            <p>Именно ей достаются самые опасные задания: устроиться в компанию, войти в закрытую общину, стать «своей» в чужом мире. Её сильные стороны — не логика, а эмпатия, память на детали и умение слушать.</p>
+            <div class="fstats"><span>2010 — пришла</span><span>«Шелкопряд» — партнёр</span><span>Defender — её машина</span></div>
+          </div>
+        </div></div></div>
+      </article>
+
+      <article class="fcard rv">
+        <button class="fhead" aria-expanded="false">
+          <span class="n">12</span>
+          <span><span class="ftag">Впереди</span><span class="ftitle">Баклан ещё вернётся</span><span class="fteaser">Восемь книг, две в запасе и название, которое уже объявлено.</span></span>
+          <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button>
+        <div class="fpanel"><div class="fpanel-in"><div class="fbody">
+          <figure class="fmedia"><img src="img/fact_next.jpg" alt="Иллюстрация: полка с восемью томами и закладкой на пустом месте — девятая книга ещё пишется." loading="lazy">
+              <span class="fcap">Иллюстрация: полка с восемью томами и закладкой на пустом месте — девятая книга ещё пишется.</span></figure>
+          <div class="fdetail">
+            <p>Роулинг не раз говорила, что хочет закончить серию на десяти романах. Восьмой, «Человек с клеймом», вышел 2 сентября 2025 года, а 13 февраля 2026-го писательница объявила название девятого — <i>Sleep Tight, Evangeline</i>, с напоминанием не забыть запятую. Даты релиза пока нет: книга пишется.</p>
+            <p>Читатели гадают, откуда взялась «Эванджелина»: отсылка к поэме Лонгфелло, к песне 2014 года с тем же названием — или к кому-то из персонажей, с кем мы ещё не знакомы.</p>
+            <div class="fstats"><span>Sleep Tight, Evangeline</span><span>план — 10 книг</span><span>сериал — 7-й сезон в декабре 2026</span></div>
+          </div>
+        </div></div></div>
+      </article>
+    </div>
+    </div>
+  </section>
+
+  <!-- ================= ВИКТОРИНА ================= -->
+  <section id="quiz">
+    <p class="eyebrow">Глава VI</p>
+    <h2>Проверить себя<span class="sm">Шесть вопросов без поисковика</span></h2>
+    <div class="ornament"><svg viewBox="0 0 40 20" aria-hidden="true"><path d="M20 2c4 6 8 8 16 8-8 0-12 2-16 8-4-6-8-8-16-8 8 0 12-2 16-8z" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="20" cy="10" r="2" fill="currentColor"/></svg></div>
+
+    <div class="quiz" id="quizBox">
+      <div class="q" data-answer="1">
+        <div class="qtext">1. Сколько романов о Страйке уже вышло?</div>
+        <div class="opts">
+          <button>6</button><button>8</button><button>10</button>
+        </div>
+        <div class="explain">Восемь: с 2013 по 2025 год. Девятый — <i>Sleep Tight, Evangeline</i> — анонсирован в феврале 2026 года.</div>
+      </div>
+      <div class="q" data-answer="0">
+        <div class="qtext">2. Как называется агентство на Денмарк-стрит?</div>
+        <div class="opts">
+          <button>«Страйк и Эллакотт»</button><button>«Страйк и партнёры»</button><button>«Страйк и Канлифф»</button>
+        </div>
+        <div class="explain">«Страйк и Эллакотт»: имя Робин появляется на двери к «Чернильно-чёрному сердцу».</div>
+      </div>
+      <div class="q" data-answer="2">
+        <div class="qtext">3. Кем Робин пришла в контору?</div>
+        <div class="opts">
+          <button>Штатным следователем</button><button>Полицейским консультантом</button><button>Временным секретарём</button>
+        </div>
+        <div class="explain">Временным секретарём в 2010 году — и осталась, чтобы стать партнёром.</div>
+      </div>
+      <div class="q" data-answer="1">
+        <div class="qtext">4. Кто играет Страйка в сериале BBC One?</div>
+        <div class="opts">
+          <button>Киллиан Скотт</button><button>Том Бёрк</button><button>Бен Кромптон</button>
+        </div>
+        <div class="explain">Том Бёрк. Робин играет Холлидей Грейнджер.</div>
+      </div>
+      <div class="q" data-answer="0">
+        <div class="qtext">5. Чьё имя носит один из главных мотивов псевдонима?</div>
+        <div class="opts">
+          <button>Роберт Ф. Кеннеди</button><button>Роберт Дауни</button><button>Роберт Льюис Стивенсон</button>
+        </div>
+        <div class="explain">Роберт Ф. Кеннеди — «мой герой», как говорила Роулинг. Фамилия же идёт из детской мечты зваться «Элла Гэлбрейт».</div>
+      </div>
+      <div class="q" data-answer="2">
+        <div class="qtext">6. Какая книга цикла самая длинная?</div>
+        <div class="opts">
+          <button>«Дурная кровь»</button><button>«Бегущая могила»</button><button>«Чернильно-чёрное сердце»</button>
+        </div>
+        <div class="explain">1 024 страницы — «Чернильно-чёрное сердце» (2022).</div>
+      </div>
+      <div class="quiz-score" id="score">Выберите ответы — счёт появится здесь.</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>О проекте</h4>
+        <p>Познавательный фан-проект о цикле романов Джоан Роулинг, публикующейся под псевдонимом Роберт Гэлбрейт, и одноимённом сериале BBC One. Никакой спойлерной информации о развязках.</p>
+        <p>Иллюстрации в стиле винтажной цветной литографии сгенерированы ИИ специально для этой страницы; портреты автора и актёров — художественные литографии по фотографиям, а не официальные материалы. Кадры из сериала принадлежат BBC и Brontë Film &amp; Television и использованы как цитаты в информационных целях.</p>
+      </div>
+      <div>
+        <h4>Источники</h4>
+        <ul>
+          <li>Cormoran Strike / Strike (TV series) — Wikipedia</li>
+          <li>The Cuckoo’s Calling, The Hallmarked Man — Wikipedia</li>
+          <li>Официальный сайт robert-galbraith.com, «Корморан Страйк: брифинг»</li>
+          <li>The Sunday Times, 13 июля 2013; The New York Times, 14 июля 2013</li>
+          <li>Newsweek (о происхождении псевдонима), StrikeFans</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-brand">Страйк &amp; Гэлбрейт · Денмарк-стрит, Лондон · MMXXVI</div>
+  </div>
+</footer>
+
+<script>
+// progress bar
+var bar = document.getElementById('progress');
+function onScroll(){
+  var h = document.documentElement;
+  var max = h.scrollHeight - h.clientHeight;
+  bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+}
+document.addEventListener('scroll', onScroll, {passive:true});
+onScroll();
+
+// reveal on scroll
+var items = document.querySelectorAll('.rv');
+if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+  items.forEach(function(el){ io.observe(el); });
+} else {
+  items.forEach(function(el){ el.classList.add('in'); });
+}
+
+// раскрывающиеся карточки (все типы: факты, персонажи, книги, сериал)
+(function(){
+  var deck = document.getElementById('factdeck');
+  var allHeads = Array.prototype.slice.call(document.querySelectorAll('.fhead, .bookhead'));
+
+  function setOpen(card, open, head){
+    card.classList.toggle('open', open);
+    if (head) head.setAttribute('aria-expanded', open ? 'true' : 'false');
+    var img = card.querySelector('img[loading="lazy"]');
+    if (open && img) img.loading = 'eager';
+  }
+
+  allHeads.forEach(function(head){
+    head.addEventListener('click', function(){
+      var card = head.closest('.book') || head.closest('.fact') || head.closest('.fcard');
+      if (!card) return;
+      setOpen(card, !card.classList.contains('open'), head);
+      syncToggle();
+    });
+  });
+
+  function deckCards(){ return deck ? Array.prototype.slice.call(deck.querySelectorAll('.fcard')) : []; }
+  function syncToggle(){
+    var toggleAll = document.getElementById('toggleAll');
+    if (!toggleAll) return;
+    var cards = deckCards();
+    if (!cards.length) return;
+    var allOpen = cards.every(function(c){ return c.classList.contains('open'); });
+    toggleAll.textContent = allOpen ? 'Свернуть все карточки' : 'Раскрыть все карточки';
+    toggleAll.setAttribute('aria-expanded', allOpen ? 'true' : 'false');
+  }
+
+  var toggleAll = document.getElementById('toggleAll');
+  if (toggleAll){
+    toggleAll.addEventListener('click', function(){
+      var cards = deckCards();
+      if (!cards.length) return;
+      var allOpen = cards.every(function(c){ return c.classList.contains('open'); });
+      cards.forEach(function(c){ setOpen(c, !allOpen, c.querySelector('.fhead')); });
+      syncToggle();
+    });
+  }
+
+  // первая карточка главы V раскрыта сразу
+  var first = deckCards()[0];
+  if (first) setOpen(first, true, first.querySelector('.fhead'));
+  syncToggle();
+})();
+
+// quiz
+(function(){
+  var quiz = document.getElementById('quizBox');
+  var scoreEl = document.getElementById('score');
+  var qs = Array.prototype.slice.call(quiz.querySelectorAll('.q'));
+  var answered = 0, correct = 0;
+  quiz.addEventListener('click', function(ev){
+    var btn = ev.target.closest('.q button');
+    if (!btn) return;
+    var q = btn.closest('.q');
+    if (q.dataset.done) return;
+    q.dataset.done = '1';
+    var idx = Array.prototype.indexOf.call(q.querySelectorAll('button'), btn);
+    var right = Number(q.dataset.answer);
+    var buttons = q.querySelectorAll('button');
+    buttons[right].classList.add('correct');
+    if (idx !== right) btn.classList.add('wrong'); else correct++;
+    buttons.forEach(function(b){ b.disabled = true; });
+    q.querySelector('.explain').classList.add('show');
+    answered++;
+    if (answered === qs.length){
+      var verdict = correct === qs.length ? 'Идеально. Вы явно уже жили на Денмарк-стрит.'
+        : correct >= 4 ? 'Отличный результат — вы точно читали книги, а не только смотрели афиши.'
+        : correct >= 2 ? 'Хорошее начало: половина фактов уже ваша.'
+        : 'Есть повод перечитать главы выше — и включить первый сезон.';
+      scoreEl.textContent = 'Правильно: ' + correct + ' из ' + qs.length + '. ' + verdict;
+    } else {
+      scoreEl.textContent = 'Отвечено: ' + answered + ' из ' + qs.length + '.';
+    }
+  });
+})();
+</script>
+</body>
+</html>
